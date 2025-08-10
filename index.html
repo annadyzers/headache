@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Symptom Tracker</title>
+  <link href="/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <h1>Daily Symptom Tracker</h1>
+
+  <!-- Auth UI -->
+  <div id="authBox">
+    <div id="auth-forms">
+      <div class="card">
+        <h2>Log In</h2>
+        <label>Email <input type="email" id="loginEmail" /></label>
+        <label>Password <input type="password" id="loginPassword" /></label>
+        <button id="loginBtn" type="button">Log In</button>
+      </div>
+
+      <div class="card">
+        <h2>Sign Up</h2>
+        <label>Email <input type="email" id="signupEmail" /></label>
+        <label>Password <input type="password" id="signupPassword" /></label>
+        <button id="signupBtn" type="button">Create Account</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- App UI -->
+  <div id="appBox" style="display:none;">
+    <div class="topbar">
+      <div id="whoami"></div>
+      <button id="logoutBtn" type="button">Log Out</button>
+    </div>
+
+    <form id="symptomForm" class="card">
+      <label>Date: <input type="date" id="date"></label>
+      <label>Pain Level (0-10): <input type="number" id="pain" min="0" max="10"></label>
+      <label>Symptoms: <textarea id="symptoms" placeholder="e.g. headache, weakness, burning chest..."></textarea></label>
+      <label>Medications Taken: <textarea id="meds" placeholder="e.g. Rizatriptan, Buscopan..."></textarea></label>
+      <label>Notes: <textarea id="notes" placeholder="Other details..."></textarea></label>
+      <div class="actions">
+        <button type="button" id="saveBtn">Save Entry</button>
+        <button type="button" id="exportBtn">Export CSV</button>
+      </div>
+    </form>
+
+    <div class="card">
+      <h2>Your Entries</h2>
+      <div id="entriesList" class="entries"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

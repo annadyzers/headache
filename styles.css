@@ -1,0 +1,34 @@
+:root{
+  --bg:#121212; --panel:#1e1e1e; --text:#e0e0e0; --muted:#9aa0a6; --accent:#90caf9; --border:#333;
+}
+
+*{box-sizing:border-box}
+body{font-family:Arial, sans-serif;background:var(--bg);color:var(--text);margin:0;padding:24px}
+h1{color:var(--accent);margin-top:0}
+h2{margin:0 0 10px}
+
+label{display:block;margin-top:10px}
+input,textarea,button{background:var(--panel);color:var(--text);border:1px solid var(--border);padding:8px;margin-top:5px;width:100%}
+textarea{min-height:80px;resize:vertical}
+button{cursor:pointer}
+button:hover{background:#2a2a2a}
+
+.card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:16px;margin:16px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+
+#auth-forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+#logoutBtn{width:auto}
+
+.entries{display:flex;flex-direction:column;gap:10px}
+.entry{
+  display:grid;gap:6px;
+  grid-template-columns: 1fr auto;
+  padding:12px;border:1px solid var(--border);border-radius:6px;background:#171717;
+}
+.entry-header{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:0.95em}
+.entry-main{grid-column:1/-1}
+.entry-actions{display:flex;gap:8px}
+.badge{background:#222;border:1px solid var(--border);padding:2px 8px;border-radius:999px;font-size:0.85em;color:var(--text)}
+.small{font-size:0.9em;color:var(--muted)}
